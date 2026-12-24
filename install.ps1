@@ -1,9 +1,9 @@
 #Requires -Version 5.1
 $ErrorActionPreference = 'Stop'
-$Dest = Join-Path $env:LOCALAPPDATA 'iinze0\bin'
+$Dest = Join-Path $env:LOCALAPPDATA 'vantl0\bin'
 New-Item -ItemType Directory -Force -Path $Dest | Out-Null
 
-$Base = 'https://raw.githubusercontent.com/iinze0/steam-tools/main'
+$Base = 'https://raw.githubusercontent.com/vantl0/steam-tools/main'
 $Files = @('steam-reclaim.ps1', 'steam-saves.ps1', 'shelf.ps1', 'steam-reclaim.cmd', 'steam-saves.cmd', 'shelf.cmd')
 
 $Here = $PSScriptRoot

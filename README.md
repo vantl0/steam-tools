@@ -15,7 +15,7 @@ Works with extra Steam libraries (`D:\Games`, etc). Reads the Steam install path
 PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/iinze0/steam-tools/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/vantl0/steam-tools/main/install.ps1 | iex
 ```
 
 Close and reopen the terminal. Then:
@@ -26,7 +26,7 @@ steam-saves list
 shelf
 ```
 
-Scripts land in `%LOCALAPPDATA%\iinze0\bin` and that folder is added to your user PATH.
+Scripts land in `%LOCALAPPDATA%\vantl0\bin` and that folder is added to your user PATH.
 
 ## Use
 
